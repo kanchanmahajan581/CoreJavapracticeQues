@@ -17,7 +17,9 @@ public class Divides{
     public static void main(String[] args) {
         Divides d= new Divides();
         d.divide();
-        
+
+        System.out.print("gchjdgfjhgkgj");
+
     }}
 
 
