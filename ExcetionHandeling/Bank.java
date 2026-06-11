@@ -1,19 +1,20 @@
 public class Bank{
     static double balance=1000;   
 
-    public static void withDraw(double amount){
+    public static void withDraw(double amount) throws Exception{
 
         if(amount>balance){
             throw new Exception("Insufficent");
         }
         else{
-            System.out.print("done");
+            balance= balance-amount;
+            System.out.print("remaining balance"+balance);
         }  
 
     }
     public static void main(String[] args){
         try{
-            withDraw(2000);
+            withDraw(500);
         }catch(Exception e){
             System.out.println(e.getMessage());
         }
