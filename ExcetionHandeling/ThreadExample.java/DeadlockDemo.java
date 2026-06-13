@@ -1,5 +1,8 @@
 public class DeadlockDemo{
+
+    private static Object lock2;
     public static void main(String[]args){
+        Object lock1 = null;
         Thread t1=new Thread(()->{
             synchronized(lock1){
                 System.out.println("Thraed 1 lock 1");
